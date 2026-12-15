@@ -103,6 +103,24 @@ button {
     image-rendering: pixelated;
 }
 
+.current-hero--smooth img {
+    image-rendering: auto;
+}
+
+.current-hero--section {
+    margin-top: 3rem;
+}
+
+.current-card__placeholder {
+    padding: 0.2rem 0.5rem;
+    background: var(--color-surface);
+    color: var(--color-text-secondary);
+    font-family: var(--font-heading);
+    font-size: 0.65rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
 .current-project__grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -444,6 +462,127 @@ button {
 
 .keywords__item:last-child::after {
     content: '';
+}
+
+/* Experience (past page): same small mono text as the keyword lists */
+.job {
+    padding: 0.9rem 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.job:first-of-type {
+    padding-top: 0.25rem;
+}
+
+.job:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+}
+
+.job__head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+}
+
+.job__company {
+    margin: 0;
+    font-family: var(--font-heading);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--color-text);
+}
+
+.job__dates,
+.job__role,
+.job__note,
+.job__list {
+    font-family: var(--font-heading);
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    line-height: 1.6;
+    color: var(--color-text-secondary);
+}
+
+.job__dates {
+    white-space: nowrap;
+}
+
+.job__role {
+    margin: 0.15rem 0 0.5rem;
+    color: var(--color-text);
+}
+
+.job__note {
+    margin: 0 0 0.5rem;
+}
+
+.job__list {
+    margin: 0;
+    padding-left: 1.1rem;
+}
+
+.job__project {
+    margin: 0.9rem 0 0.4rem;
+    font-family: var(--font-heading);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--color-text);
+}
+
+.job__project span {
+    margin-left: 0.4rem;
+    font-size: 0.65rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    text-transform: none;
+    color: var(--color-text-secondary);
+}
+
+.job__list li {
+    margin-bottom: 0.3rem;
+}
+
+.job__list li::marker {
+    color: var(--color-border-light);
+}
+
+.job__list strong {
+    color: var(--color-text);
+    font-weight: 600;
+}
+
+@media (min-width: 900px) {
+    .job__company {
+        font-size: 0.85rem;
+    }
+
+    .job__dates,
+    .job__role,
+    .job__note,
+    .job__list {
+        font-size: 0.75rem;
+    }
+}
+
+@media (max-width: 899px) {
+    .job__company {
+        font-size: 0.72rem;
+    }
+
+    .job__dates,
+    .job__role,
+    .job__note,
+    .job__list {
+        font-size: 0.65rem;
+    }
 }
 
 /* Links styled to match regular items */

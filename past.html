@@ -4,30 +4,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>D.R. Albright | Past</title>
+    <title>D.R. Albright | Experience</title>
 
     <!-- SEO Meta Tags -->
     <meta name="description"
-        content="Past work archive for D.R. Albright - Signal Studios, Toy Soldiers, AAA development, shipped titles, art direction, and studio leadership.">
+        content="Experience and work history for D.R. Albright: BitterEngine, Signal Studios, Toy Soldiers, AAA development, shipped titles, art direction, and studio leadership.">
     <meta name="keywords"
-        content="video game developer, game development, Signal Studios, Toy Soldiers, game director, AAA games, indie games, game art, Unity, Unreal">
+        content="video game developer, game development, Signal Studios, Toy Soldiers, BitterEngine, COMMAND RIG 3000, game engine development, AI tools, game director, AAA games, indie games, game art">
     <meta name="author" content="D.R. Albright">
 
     <!-- Social -->
-    <meta property="og:title" content="D.R. Albright | Past">
+    <meta property="og:title" content="D.R. Albright | Experience">
     <meta property="og:description"
-        content="Past work archive for D.R. Albright: Signal Studios, Toy Soldiers, shipped titles, and AAA development history.">
+        content="Experience and work history for D.R. Albright: BitterEngine, Signal Studios, Toy Soldiers, shipped titles, and AAA development.">
     <meta property="og:image" content="images/portrait.jpg">
     <meta property="og:url" content="https://mostlypeaceful.github.io/dr-albright">
     <meta property="og:type" content="website">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="D.R. Albright | Past">
+    <meta name="twitter:title" content="D.R. Albright | Experience">
     <meta name="twitter:description"
-        content="Past work archive for D.R. Albright: shipped titles, Signal Studios, Toy Soldiers, and AAA development history.">
+        content="Experience and work history for D.R. Albright: BitterEngine, Signal Studios, Toy Soldiers, shipped titles, and AAA development.">
     <meta name="twitter:image" content="images/portrait.jpg">
 
-    <link rel="stylesheet" href="styles.css?v=20260604">
+    <link rel="stylesheet" href="styles.css?v=20261214i">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
         crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
@@ -37,10 +37,10 @@
         <!-- Header Section (Centered Above Video) -->
         <div class="portfolio__header">
             <h3 class="portfolio__header-name">D.R. ALBRIGHT III</h3>
-            <p class="portfolio__header-title">GAME DEVELOPER | PAST</p>
+            <p class="portfolio__header-title">GAME DEVELOPER | EXPERIENCE</p>
             <div class="portfolio__header-links">
                 <a href="index.html" class="portfolio__header-text-link">current</a>
-                <a href="past.html" class="portfolio__header-text-link is-active" aria-current="page">past</a>
+                <a href="past.html" class="portfolio__header-text-link is-active" aria-current="page">experience</a>
                 <a href="mailto:dralbright3@gmail.com" class="portfolio__header-link">
                     <i class="fas fa-envelope"></i>
                 </a>
@@ -49,6 +49,10 @@
                 </a>
                 <a href="https://x.com/ToySoldiersGame" target="_blank" class="portfolio__header-link">
                     <i class="fab fa-x-twitter"></i>
+                </a>
+                <a href="https://www.youtube.com/@douglasalbright1776" target="_blank" class="portfolio__header-link"
+                    aria-label="YouTube">
+                    <i class="fab fa-youtube"></i>
                 </a>
                 <a href="docs/DR Albright 2026.pdf" target="_blank" class="portfolio__header-link">
                     <i class="fas fa-file-pdf"></i>
@@ -71,9 +75,168 @@
                     developer with over 25 years of experience developing games at EA, Snowblind Studios, Zipper
                     Interactive, and THQ. After founding
                     Signal Studios and leading the Toy Soldiers franchise to 2 D.I.C.E. nominations and millions in
-                    sales, I am currently focused on indie game development, creating a historical RPG concerning the American Indian Wars. I specialize in bridging the gap between old-school game development techniques and modern technologies to build authentic games without large teams or
+                    sales, I am now building games and tools at Bittertrain Games: BitterEngine, a complete game engine and toolset that any AI model or application can operate through COMMAND RIG 3000; History Engine, an internal tool for working with primary source history; and Flight of the Nez Perce 1877, a historical RPG. I specialize in
+                    bridging the gap between old-school game development techniques and modern technologies,
+                    including AI, to build authentic games without large teams or
                     technological bloat.</p>
             </div>
+            <div class="keywords__section">
+                <h3 class="keywords__heading">EXPERIENCE#</h3>
+
+                <article class="job">
+                    <header class="job__head">
+                        <h4 class="job__company"><a href="https://www.bittertrain.com/" target="_blank">Bittertrain Games</a></h4>
+                        <span class="job__dates">present</span>
+                    </header>
+                    <p class="job__role">Independent Developer · Seattle, WA</p>
+                    <h5 class="job__project">BitterEngine <span>game engine and toolset</span></h5>
+                    <p class="job__note">BitterEngine is a complete game engine and toolset, built from the
+                        one we created at Signal Studios to develop and publish games. The runtime is 64-bit
+                        C++ on Windows and DirectX 11, with rendering, audio, animation, particle effects, AI,
+                        Squirrel scripting and UI.</p>
+                    <p class="job__note">All content is authored in one editor, BitterEditor: levels and
+                        terrain, effects, shader graphs, animation, AI goal graphs, scripts, data tables,
+                        texture atlases, UI and audio. Files convert on save and reload in the running game.
+                        The toolset also includes a Blender extension, an in-game debug menu and profiler, a
+                        project launcher, and a mod system for adding levels, units, scripts and models
+                        without source access.</p>
+                    <h5 class="job__project">COMMAND RIG 3000 <span>AI harness for BitterEngine</span></h5>
+                    <p class="job__note">COMMAND RIG 3000 is the AI harness I built for BitterEngine. It lets
+                        any AI model or application operate the editor through the same typed operations a
+                        person uses, from a command line, an MCP server (Claude Code, Codex, Cursor) or the
+                        built-in agent, Mr. Bitter. It runs on OpenAI, Claude, Gemini or local models through
+                        Ollama.</p>
+                    <p class="job__note">A natural language request becomes a sequence of editor operations
+                        and produces standard, editable source files, with Undo and a log of every run. The
+                        harness also drives Blender, generates 3D models, upscales textures, and runs the game
+                        for testing.</p>
+                    <h5 class="job__project">History Engine <span>and Flight of the Nez Perce 1877</span></h5>
+                    <ul class="job__list">
+                        <li>An internal tool that turns primary sources, rules, media and AI assistance into
+                            an interactive historical agent. Reviewed records live in JSON, Python loads them
+                            and runs the state and rules, and AI handles narration, drafts, repairs, prompts
+                            and summaries without deciding the facts. The current knowledge base is built
+                            around the 1877 Nez Perce War, from about 3,000 primary source documents.</li>
+                        <li><strong>Prometheus PDF:</strong> batch converts PDFs, scans, historical newspapers
+                            and damaged OCR into editable pages and optional structured JSON, keeping the
+                            original for checking. Uses local text extraction and OCR for large jobs, lets the
+                            user repair bad text in place, and builds an index, a browsable site and a
+                            knowledge map across processed documents.</li>
+                        <li><strong>ASCIInator3000:</strong> converts images, text, PDFs and GIFs into terminal
+                            art and animation, with a frame timeline, audio-driven and terminal effects, and
+                            export to ANSI, plain text, Markdown, HTML, JSON, PNG, sprite sheets and GIF.</li>
+                        <li><strong>Terminal Tool:</strong> the interactive front end, with Professor mode for
+                            lessons and quizzes, persona chat with historical figures, an RPG survival mode on
+                            the historical event chain, trivia from source records, and a Content mode for
+                            drafts, scripts, series and engine art. Runs on local AI through Ollama or cloud
+                            AI, and keeps hard facts out of the model's control. Prompt checks and logged
+                            feedback catch drift before image jobs run.</li>
+                        <li><strong>Flight of the Nez Perce 1877:</strong> a large-scale historical rogue-like
+                            RPG with procedural world generation covering 2 million square miles. Uses
+                            chunk-based streaming and blends hand-authored levels with procedural content.</li>
+                    </ul>
+                </article>
+
+                <article class="job">
+                    <header class="job__head">
+                        <h4 class="job__company"><a href="https://grokipedia.com/page/signal_studios" target="_blank">Signal Studios</a></h4>
+                        <span class="job__dates">2007 – 2023</span>
+                    </header>
+                    <p class="job__role">Founder, President &amp; Creative Director · Bothell, WA</p>
+                    <p class="job__note">Founded the studio and grew it from 3 to 55 employees. Game Developer Magazine
+                        named it a "Top 30 Developer Worldwide."</p>
+                    <ul class="job__list">
+                        <li><strong>Executive leadership:</strong> raised $27M in project funding from publishers including
+                            Microsoft, Ubisoft, and GungHo Online Entertainment.</li>
+                        <li><strong>Creative direction:</strong> created and directed the Toy Soldiers franchise, which
+                            sold over 3 million copies across Xbox, PlayStation, Nintendo Switch, and Steam.</li>
+                        <li><strong>Critical acclaim:</strong> Toy Soldiers earned two D.I.C.E. Award nominations for
+                            "Strategy Game of the Year."</li>
+                        <li><strong>Technology:</strong> started SigEngine in 2007, the proprietary engine and full toolset
+                            that shipped Toy Soldiers, Cold War, Ascend: Hand of Kul, and War Chest. It continues today as
+                            BitterEngine.</li>
+                        <li><strong>Production:</strong> ran budgets, schedules, and live-ops for AAA and original-IP
+                            titles on console, PC, and mobile.</li>
+                        <li><strong>Portfolio:</strong> delivered 8 original titles across strategy, action-RPG, survival,
+                            and mobile.</li>
+                    </ul>
+                </article>
+
+                <article class="job">
+                    <header class="job__head">
+                        <h4 class="job__company"><a href="https://grokipedia.com/page/Snowblind_Studios" target="_blank">Snowblind Studios</a></h4>
+                        <span class="job__dates">2005 – 2007</span>
+                    </header>
+                    <p class="job__role">Tools / Creative Lead, Engine Team</p>
+                    <ul class="job__list">
+                        <li>Tools and creative lead for the game engine team.</li>
+                        <li>Worked with engineering to optimize art pipelines and workflow tools.</li>
+                        <li>Contributed to Justice League Heroes (PS2, PSP, Xbox).</li>
+                    </ul>
+                </article>
+
+                <article class="job">
+                    <header class="job__head">
+                        <h4 class="job__company"><a href="https://grokipedia.com/page/Zipper_Interactive" target="_blank">Zipper Interactive</a></h4>
+                        <span class="job__dates">2004 – 2005</span>
+                    </header>
+                    <p class="job__role">Art Lead / Artist</p>
+                    <ul class="job__list">
+                        <li><strong>Art lead:</strong> led art production on SOCOM: U.S. Navy SEALs Fireteam Bravo (PSP).</li>
+                        <li><strong>Artist:</strong> environment and asset work on SOCOM III: U.S. Navy SEALs (PS2).</li>
+                    </ul>
+                </article>
+
+                <article class="job">
+                    <header class="job__head">
+                        <h4 class="job__company"><a href="https://www.ea.com/" target="_blank">Electronic Arts (EA Los Angeles)</a></h4>
+                        <span class="job__dates">2003 – 2004</span>
+                    </header>
+                    <p class="job__role">CG Artist III</p>
+                    <ul class="job__list">
+                        <li>First-person weapon modeler for the Medal of Honor franchise.</li>
+                        <li>High-fidelity hard-surface modeling and texturing for AAA FPS titles.</li>
+                    </ul>
+                </article>
+
+                <article class="job">
+                    <header class="job__head">
+                        <h4 class="job__company"><a href="https://grokipedia.com/page/THQ" target="_blank">THQ</a></h4>
+                        <span class="job__dates">2002 – 2003</span>
+                    </header>
+                    <p class="job__role">Art Lead</p>
+                    <ul class="job__list">
+                        <li>Led art teams on multi-SKU releases (Xbox, PC, GameCube).</li>
+                        <li>Shipped Red Faction II and Summoner: A Goddess Reborn.</li>
+                        <li>Primary toolset: 3ds Max.</li>
+                    </ul>
+                </article>
+
+                <article class="job">
+                    <header class="job__head">
+                        <h4 class="job__company"><a href="https://www.ea.com/" target="_blank">EA Seattle</a></h4>
+                        <span class="job__dates">2001 – 2002</span>
+                    </header>
+                    <p class="job__role">Track Artist</p>
+                    <ul class="job__list">
+                        <li>Built environment and track assets for Need for Speed: Hot Pursuit 2.</li>
+                        <li>Made early visual prototypes and presentations for Need for Speed: Most Wanted.</li>
+                        <li>Primary toolset: Maya.</li>
+                    </ul>
+                </article>
+
+                <article class="job">
+                    <header class="job__head">
+                        <h4 class="job__company">Knowonder, Inc.</h4>
+                        <span class="job__dates">2000 – 2001</span>
+                    </header>
+                    <p class="job__role">Environment Artist</p>
+                    <ul class="job__list">
+                        <li>Modeled 3D environments for Azurik: Rise of Perathia (Xbox launch title).</li>
+                    </ul>
+                </article>
+            </div>
+
             <div class="keywords__section">
                 <h3 class="keywords__heading">SHIPPED TITLES#</h3>
                 <div class="keywords__list shipped-grid">
@@ -84,11 +247,10 @@
                     <a href="https://www.metacritic.com/game/xbox-360/toy-soldiers-cold-war" target="_blank"
                         class="keywords__item" data-boxart="images/coldwar.webp">toy soldiers: cold war</a>
                     <a href="https://store.steampowered.com/app/262120/Toy_Soldiers_Complete/" target="_blank"
-                        class="keywords__item" data-boxart="images/tscomplete.webp">toy soldier complete</a>
+                        class="keywords__item" data-boxart="images/tscomplete.webp">toy soldiers complete</a>
                     <a href="https://youtu.be/tIfU0cyX4jg" target="_blank" class="keywords__item"
-                        data-boxart="images/warchest.webp">toy soldiers
-                        warchest</a>
-                    <span class="keywords__item" data-boxart="images/TS_Kaiser_BoxArt.png">kaisers battle</span>
+                        data-boxart="images/warchest.webp">toy soldiers war chest</a>
+                    <span class="keywords__item" data-boxart="images/TS_Kaiser_BoxArt.png">kaiser's battle</span>
                     <a href="https://www.youtube.com/watch?v=y1DCElxNSPc" target="_blank" class="keywords__item"
                         data-boxart="images/TS_Invasion_BoxArt.png">invasion</a>
                     <a href="https://www.youtube.com/watch?v=P1I_sEq1KWc" target="_blank" class="keywords__item"
@@ -144,61 +306,84 @@
             <div class="keywords__section">
                 <h3 class="keywords__heading">COMPETENCIES#</h3>
                 <div class="keywords__list">
+                    <span class="keywords__item">studio founder</span>
                     <span class="keywords__item">studio management</span>
                     <span class="keywords__item">creative direction</span>
-                    <span class="keywords__item">game design</span> <span class="keywords__item">systems design</span>
+                    <span class="keywords__item">game design</span>
+                    <span class="keywords__item">systems design</span>
                     <span class="keywords__item">creative management</span>
                     <span class="keywords__item">tech management</span>
+                    <span class="keywords__item">team management</span>
                     <span class="keywords__item">game planning</span>
                     <span class="keywords__item">game pitching</span>
                     <span class="keywords__item">biz dev</span>
-                    <span class="keywords__item">team management</span>
+                    <span class="keywords__item">publisher relations</span>
+                    <span class="keywords__item">game development from concept to shipping</span>
+                    <span class="keywords__item">game engine and editor development</span>
+                    <span class="keywords__item">game development tools</span>
+                    <span class="keywords__item">development pipelines</span>
+                    <span class="keywords__item">asset pipelines</span>
+                    <span class="keywords__item">AI-assisted development</span>
+                    <span class="keywords__item">AI agent tooling</span>
+                    <span class="keywords__item">agent-operated editors</span>
+                    <span class="keywords__item">MCP server design</span>
+                    <span class="keywords__item">AI pipeline integration</span>
+                    <span class="keywords__item">RAG and knowledge bases</span>
+                    <span class="keywords__item">local and cloud models</span>
+                    <span class="keywords__item">automated testing</span>
+                    <span class="keywords__item">procedural world generation</span>
+                    <span class="keywords__item">modding and creator tools</span>
+                    <span class="keywords__item">world building</span>
+                    <span class="keywords__item">rapid prototyping</span>
                     <span class="keywords__item">xbox</span>
                     <span class="keywords__item">playstation</span>
                     <span class="keywords__item">nintendo</span>
                     <span class="keywords__item">mobile</span>
                     <span class="keywords__item">steam</span>
-                    <span class="keywords__item">development pipelines</span>
-                    <span class="keywords__item">game development from concept to shipping</span>
-                    <span class="keywords__item">game development tools</span>
-                    <span class="keywords__item">AI pipeline integration</span>
-                    <span class="keywords__item">studio founder</span>
-                    <span class="keywords__item">world building</span>
-                    <span class="keywords__item">rapid prototyping</span>
                 </div>
             </div>
 
             <div class="keywords__section">
                 <h3 class="keywords__heading">SOFTWARE AND TECH#</h3>
                 <div class="keywords__list">
-                    <span class="keywords__item">adobe</span>
-                    <span class="keywords__item">autodesk</span>
-                    <span class="keywords__item">maya</span>
-                    <span class="keywords__item">studio max</span>
-                    <span class="keywords__item">blender</span>
-                    <span class="keywords__item">zbrush</span>
-                    <span class="keywords__item">vscode</span>
-                    <span class="keywords__item">proprietary gamne engines and tools</span>
-                    <span class="keywords__item">photoshop</span>
-                    <span class="keywords__item">aseprite</span>
-                    <span class="keywords__item">vegas</span>
-                    <span class="keywords__item">claude cli</span>
-                    <span class="keywords__item">jira</span>
-                    <span class="keywords__item">perforce</span>
-                    <span class="keywords__item">git</span>
-                    <span class="keywords__item">visual studio</span>
-                    <span class="keywords__item">cursor</span>
-                    <span class="keywords__item">premier</span>
-                    <span class="keywords__item">reallusion suite</span>
+                    <span class="keywords__item">c++</span>
+                    <span class="keywords__item">c#</span>
+                    <span class="keywords__item">python</span>
+                    <span class="keywords__item">javascript</span>
+                    <span class="keywords__item">lua</span>
+                    <span class="keywords__item">squirrel</span>
+                    <span class="keywords__item">hlsl</span>
+                    <span class="keywords__item">html / css</span>
+                    <span class="keywords__item">directx 11</span>
+                    <span class="keywords__item">bitterengine</span>
+                    <span class="keywords__item">proprietary game engines and tools</span>
+                    <span class="keywords__item">unreal</span>
                     <span class="keywords__item">unity</span>
                     <span class="keywords__item">godot</span>
-                    <span class="keywords__item">unreal</span>
+                    <span class="keywords__item">claude code</span>
+                    <span class="keywords__item">codex</span>
+                    <span class="keywords__item">cursor</span>
+                    <span class="keywords__item">mcp</span>
+                    <span class="keywords__item">ollama</span>
+                    <span class="keywords__item">openai, claude and gemini apis</span>
                     <span class="keywords__item">ai tools</span>
-                    <span class="keywords__item">c sharp</span>
-                    <span class="keywords__item">python</span>
-                    <span class="keywords__item">js</span>
-                    <span class="keywords__item">lua</span>
-                    <span class="keywords__item">css</span>
+                    <span class="keywords__item">visual studio</span>
+                    <span class="keywords__item">vscode</span>
+                    <span class="keywords__item">git</span>
+                    <span class="keywords__item">perforce</span>
+                    <span class="keywords__item">jira</span>
+                    <span class="keywords__item">blender</span>
+                    <span class="keywords__item">maya</span>
+                    <span class="keywords__item">3ds max</span>
+                    <span class="keywords__item">zbrush</span>
+                    <span class="keywords__item">autodesk</span>
+                    <span class="keywords__item">reallusion suite</span>
+                    <span class="keywords__item">meshy</span>
+                    <span class="keywords__item">adobe</span>
+                    <span class="keywords__item">photoshop</span>
+                    <span class="keywords__item">aseprite</span>
+                    <span class="keywords__item">premiere</span>
+                    <span class="keywords__item">vegas</span>
                 </div>
             </div>
 
@@ -207,21 +392,25 @@
             <div class="keywords__section">
                 <h3 class="keywords__heading">JOB TITLES#</h3>
                 <div class="keywords__list">
-                    <span class="keywords__item">studio manager</span>
+                    <span class="keywords__item">studio founder</span>
                     <span class="keywords__item">president</span>
+                    <span class="keywords__item">studio manager</span>
                     <span class="keywords__item">creative director</span>
                     <span class="keywords__item">design director</span>
                     <span class="keywords__item">art director</span>
+                    <span class="keywords__item">technical director</span>
                     <span class="keywords__item">executive producer</span>
                     <span class="keywords__item">producer</span>
-                    <span class="keywords__item">art lead</span>
                     <span class="keywords__item">design lead</span>
-                    <span class="keywords__item">technical director</span>
+                    <span class="keywords__item">art lead</span>
+                    <span class="keywords__item">independent developer</span>
+                    <span class="keywords__item">engine and tools developer</span>
+                    <span class="keywords__item">ai tools developer</span>
                     <span class="keywords__item">technical artist</span>
                     <span class="keywords__item">cg artist</span>
-                    <span class="keywords__item">artist</span>
                     <span class="keywords__item">3d artist</span>
                     <span class="keywords__item">2d artist</span>
+                    <span class="keywords__item">artist</span>
                     <span class="keywords__item">researcher</span>
                 </div>
             </div>
@@ -243,7 +432,7 @@
                         class="keywords__item">zipper interactive</a>
                     <a href="https://grokipedia.com/page/Snowblind_Studios" target="_blank"
                         class="keywords__item">snowblind studios</a>
-                    <span class="keywords__item">knowwonder</span>
+                    <span class="keywords__item">knowonder</span>
                 </div>
             </div>
         </div>

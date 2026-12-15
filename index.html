@@ -7,14 +7,14 @@
     <title>D.R. Albright | Current</title>
 
     <meta name="description"
-        content="Current work: Flight of the Nez Perce 1877, History Engine, and Bittertrain Games.">
+        content="Current work: BitterEngine, Flight of the Nez Perce 1877, History Engine, and Bittertrain Games.">
     <meta name="keywords"
         content="D.R. Albright, American Indian Wars RPG, history engine, Bittertrain Games Studio, game development">
     <meta name="author" content="D.R. Albright">
 
     <meta property="og:title" content="D.R. Albright | Current">
     <meta property="og:description"
-        content="Current work: Flight of the Nez Perce 1877, History Engine, and Bittertrain Games.">
+        content="Current work: BitterEngine, Flight of the Nez Perce 1877, History Engine, and Bittertrain Games.">
     <meta property="og:image" content="images/warrior.png">
     <meta property="og:url" content="https://mostlypeaceful.github.io/dr-albright">
     <meta property="og:type" content="website">
@@ -22,10 +22,10 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="D.R. Albright | Current">
     <meta name="twitter:description"
-        content="Current work: Flight of the Nez Perce 1877, History Engine, and Bittertrain Games.">
+        content="Current work: BitterEngine, Flight of the Nez Perce 1877, History Engine, and Bittertrain Games.">
     <meta name="twitter:image" content="images/warrior.png">
 
-    <link rel="stylesheet" href="styles.css?v=20260604">
+    <link rel="stylesheet" href="styles.css?v=20261214i">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
         crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
@@ -37,7 +37,7 @@
             <p class="portfolio__header-title">GAME DEVELOPER | CURRENT</p>
             <div class="portfolio__header-links">
                 <a href="index.html" class="portfolio__header-text-link is-active" aria-current="page">current</a>
-                <a href="past.html" class="portfolio__header-text-link">past</a>
+                <a href="past.html" class="portfolio__header-text-link">experience</a>
                 <a href="https://www.bittertrain.com/" target="_blank" class="portfolio__header-link"
                     aria-label="Bittertrain Games">
                     <i class="fas fa-train"></i>
@@ -49,6 +49,10 @@
                     aria-label="GitHub">
                     <i class="fab fa-github"></i>
                 </a>
+                <a href="https://www.youtube.com/@douglasalbright1776" target="_blank" class="portfolio__header-link"
+                    aria-label="YouTube">
+                    <i class="fab fa-youtube"></i>
+                </a>
                 <a href="docs/DR Albright 2026.pdf" target="_blank" class="portfolio__header-link" aria-label="CV">
                     <i class="fas fa-file-pdf"></i>
                 </a>
@@ -57,7 +61,61 @@
 
         <section class="current-project" aria-labelledby="current-title">
             <h1 id="current-title" class="sr-only">Current</h1>
-            <div class="current-hero">
+
+            <!-- BitterEngine. TODO: the hero and three card images are not links yet. Add href="..." (YouTube) to each <a> when ready. -->
+            <a class="current-hero current-hero--smooth">
+                <img src="images/bitterengine-hero-crt.jpg" width="1200" height="675" alt="BitterEngine logo">
+            </a>
+            <div class="current-project__grid">
+                <article class="current-card">
+                    <a class="current-card__media">
+                        <img src="images/bitterengine-card-selector.jpg" width="800" height="800" alt="BitterEngine Project Selector">
+                    </a>
+                    <div class="current-card__body">
+                        <h2>BitterEngine</h2>
+                        <p>BitterEngine is a complete game engine and toolset, built from the one we created at
+                            Signal Studios to develop and publish games.</p>
+                        <p>The runtime is 64-bit C++ on Windows and DirectX 11, with rendering, audio,
+                            animation, particle effects, AI, Squirrel scripting and UI.</p>
+                        <p>One editor, BitterEditor, covers levels, terrain, effects, shader graphs,
+                            animation, AI goal graphs, scripts, data tables, UI and audio. Changes convert on
+                            save and reload in the running game.</p>
+                    </div>
+                </article>
+
+                <article class="current-card">
+                    <a class="current-card__media">
+                        <img src="images/bitterengine-card-mrbitter.jpg" width="800" height="800" alt="Mr. Bitter, the built-in agent, in BitterEditor">
+                    </a>
+                    <div class="current-card__body">
+                        <h2>COMMAND RIG 3000</h2>
+                        <p>COMMAND RIG 3000 is the AI harness for BitterEngine. Any AI model or application
+                            can operate the editor through it.</p>
+                        <p>Access is through a command line, an MCP server (Claude Code, Codex, Cursor) or the
+                            built-in agent, Mr. Bitter, on OpenAI, Claude, Gemini or local models through
+                            Ollama.</p>
+                        <p>Natural language requests run as typed editor operations and produce standard,
+                            editable source files, with Undo and a log of every run.</p>
+                    </div>
+                </article>
+
+                <article class="current-card">
+                    <a class="current-card__media">
+                        <img src="images/bitterengine-card-editor.jpg" width="800" height="800" alt="BitterEditor with a mod level open">
+                    </a>
+                    <div class="current-card__body">
+                        <h2>Mods and asset tools</h2>
+                        <p>BitterEngine includes the content of Toy Soldiers: Cold War, Ascend and Toy
+                            Soldiers: War Chest as the base for mods.</p>
+                        <p>A mod is a folder of levels, units, scripts and models that needs no source access
+                            and can use any base game content.</p>
+                        <p>Asset tools include a Blender extension, 3D model generation through Meshy, and AI
+                            texture upscaling.</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="current-hero current-hero--section">
                 <img src="images/warrior.png" alt="American Indian Wars RPG hero art">
             </div>
             <div class="current-project__grid">
@@ -70,7 +128,7 @@
                         <h2>Flight of the Nez Perce 1877: American Indian Wars</h2>
                         <p>1877: The American Indian Wars is a historically accurate rogue-like RPG following the
                             1,170-mile retreat of the Nez Perce non-treaty bands while being relentlessly pursued by the
-                            U.S Army in 1877.</p>
+                            U.S. Army in 1877.</p>
                         <p>Players navigate the retreat from the Wallowa Valley toward the Canadian border, dealing with
                             survival, emotional, and tactical challenges documented in primary source accounts.</p>
                     </div>
@@ -83,11 +141,14 @@
                     </a>
                     <div class="current-card__body">
                         <h2>History Engine (terminal)</h2>
-                        <p>History Engine is a local or cloud based RAG platform which turns diverse knowledge bases into
-                            explorable terminal worlds, educational tools, and games. Asciinator3000 automates terminal
-                            media conversion, outputting ANSI, HTML, FX, and animations. Prometheus extracts and repairs
-                            messy archival data-like damaged scans, dirty JSONs, or bad OCR-transforming bulk source
-                            files into a clean, browser-based viewer and editor.</p>
+                        <p>History Engine is an internal tool that turns primary sources, rules, media and AI
+                            assistance into an interactive historical agent. JSON holds the reviewed records,
+                            Python runs the state and rules, and AI explains, drafts and summarizes without
+                            deciding the facts.</p>
+                        <p>Prometheus PDF converts PDFs, scans, newspapers and damaged OCR into structured
+                            records that can be checked and repaired. ASCIInator3000 handles terminal art,
+                            animation, effects and export. The Terminal Tool is the front end, with Professor,
+                            persona chat, RPG, trivia and Content modes.</p>
                     </div>
                 </article>
 
@@ -98,7 +159,7 @@
                     </a>
                     <div class="current-card__body">
                         <h2>Bittertrain Games</h2>
-                        <p>Bittertrain Games is an independent game studio made up of myself and few other old guys with a lot of experience developing games, creating another game. After we finish this game, we'll probably make another one.</p>
+                        <p>Bittertrain Games is an independent game studio made up of myself and a few other old guys with a lot of experience developing games, creating another game. After we finish this game, we'll probably make another one.</p>
                         <p>Our current focus is creating engaging and educational products grounded in primary source
                             American history.</p>
                         <a href="https://www.bittertrain.com/" target="_blank">bittertrain.com</a>
@@ -107,7 +168,7 @@
             </div>
         </section>
         <nav class="portfolio__bottom-nav" aria-label="Footer navigation">
-            <a href="past.html" class="portfolio__header-text-link">past</a>
+            <a href="past.html" class="portfolio__header-text-link">experience</a>
         </nav>
     </main>
 </body>
